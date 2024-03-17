@@ -1,1 +1,1 @@
-Welcome to the Markdown-Practice-B00140 wiki!
+![Independence Day](https://github.com/sixpl/Markdown-Practice-B00140/blob/main/01%20Independence%20Day%202023.jpeg)
